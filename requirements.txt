@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+jupyterlab
+notebook
+prophet
+pmdarima
+scikit-learn
+xgboost
+holidays
+openpyxl
